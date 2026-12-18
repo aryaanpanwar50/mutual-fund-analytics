@@ -1,0 +1,19 @@
+[project]
+name = "mutual-fund-analytics"
+version = "0.1.0"
+description = "Data ingestion and analysis for Indian mutual fund datasets"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "requests>=2.34.2",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "sqlalchemy>=2.1.10",
+]
+
+[tool.uv]
+package = false
